@@ -1,0 +1,39 @@
+{
+  "name": "Mani Mode Bot Pair",
+  "description": "Pair your WhatsApp number and run your own Mani Mode bot.",
+  "logo": "assets/mani-mode-bot.jpg",
+  "repository": "",
+  "keywords": [
+    "mani-mode",
+    "whatsapp-bot",
+    "pairing"
+  ],
+  "success_url": "/",
+  "buildpacks": [
+    {
+      "url": "https://github.com/heroku/heroku-buildpack-nodejs#latest"
+    }
+  ],
+  "env": {
+    "BOT_NAME": {
+      "description": "Bot name",
+      "value": "Mani Mode",
+      "required": false
+    },
+    "OWNER_NAME": {
+      "description": "Owner name",
+      "value": "Muhammad Suleman",
+      "required": false
+    },
+    "OWNER_NUMBER": {
+      "description": "Owner WhatsApp number with country code, no +",
+      "value": "",
+      "required": false
+    },
+    "SESSION_ID": {
+      "description": "Session id",
+      "value": "MANI-MODE",
+      "required": false
+    }
+  }
+}

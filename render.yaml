@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: mani-mode-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: BOT_NAME
+        value: Mani Mode
+      - key: OWNER_NAME
+        value: Muhammad Suleman
+      - key: SESSION_ID
+        value: MANI-MODE
+      - key: PREFIX
+        value: .
+      - key: MODE
+        value: public
+      - key: OWNER_NUMBER
+        sync: false
+      - key: APP_URL
+        sync: false
+      - key: PAIRING_URL
+        sync: false
+      - key: CHANNEL_LINK
+        sync: false
+      - key: CHANNEL_JID
+        sync: false
+      - key: GROUP_LINK
+        sync: false

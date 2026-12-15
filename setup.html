@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mani Mode Bot — Setup | Apna Bot Run Karein</title>
+<meta name="description" content="Mani Mode Bot setup: pair karein ya apna bot Railway/Render par deploy karein, apne naam se chalao. Developer: Muhammad Suleman (Mani Mode).">
+<link rel="icon" href="assets/mani-mode-bot.jpg">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:radial-gradient(circle at 12% 8%,rgba(124,58,237,.25),transparent 34%),radial-gradient(circle at 88% 92%,rgba(236,72,153,.18),transparent 36%),#070711;color:#fff;min-height:100vh;padding:28px 16px 48px}
+.wrap{max-width:860px;margin:0 auto}
+.hero{text-align:center;padding:28px 18px;background:rgba(10,10,22,.78);border:1px solid rgba(255,255,255,.12);border-radius:24px;backdrop-filter:blur(14px)}
+.hero img{width:128px;height:128px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.35);box-shadow:0 0 42px rgba(236,72,153,.45)}
+h1{font-size:2.1em;letter-spacing:.04em;margin:14px 0 4px;background:linear-gradient(90deg,#ff5722,#ec4899,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{opacity:.78;line-height:1.6}
+.btn{display:inline-block;margin:10px 6px 0;padding:13px 24px;border-radius:999px;font-weight:800;text-decoration:none;color:#fff;background:linear-gradient(90deg,#ff5722,#ec4899)}
+.btn.alt{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22)}
+.stats{display:flex;gap:10px;margin:18px 0}
+.stat{flex:1;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);border-radius:16px;padding:14px;text-align:center}
+.stat b{font-size:1.35em;display:block}.stat span{opacity:.7;font-size:.85em}
+.card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.11);border-radius:20px;padding:20px;margin:16px 0;line-height:1.75}
+.card h2{margin-bottom:8px;font-size:1.25em}
+.card ol,.card ul{margin-left:20px}
+code{background:rgba(255,255,255,.12);padding:1px 7px;border-radius:7px;font-size:.92em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.mini{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.11);border-radius:16px;padding:16px;line-height:1.65}
+.mini b{display:block;margin-bottom:4px}
+details{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.11);border-radius:14px;padding:14px 16px;margin:10px 0;line-height:1.7}
+summary{cursor:pointer;font-weight:700}
+.footer{text-align:center;opacity:.65;margin-top:26px;font-size:.9em}
+.warn{border-color:rgba(255,87,34,.5)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <img src="assets/mani-mode-bot.jpg" alt="Mani Mode Bot">
+    <h1>MANI MODE BOT</h1>
+    <p class="sub">Apna WhatsApp number pair karein aur bot apne naam se chalao.<br>Developer: <b>Muhammad Suleman (Mani Mode)</b></p>
+    <a class="btn" href="/">🔗 Pair Your WhatsApp</a>
+    <a class="btn alt" href="https://github.com/mani-freebot/Mani-MD" target="_blank" rel="noopener">GitHub Repo</a>
+  </section>
+
+  <div class="stats">
+    <div class="stat"><b id="statActive">—</b><span>Active Bots</span></div>
+    <div class="stat"><b>24/7</b><span>Online</span></div>
+    <div class="stat"><b>Free</b><span>Pairing</span></div>
+  </div>
+
+  <section class="card">
+    <h2>📲 Pair kaise karein? (Roman Urdu)</h2>
+    <ol>
+      <li>Upar <b>Pair Your WhatsApp</b> button dabayein.</li>
+      <li>Apna WhatsApp number country code ke sath likhein, maslan <code>923001234567</code> (<code>+</code> nahi lagana).</li>
+      <li><b>GET PAIR CODE</b> dabayein aur code copy karein.</li>
+      <li>WhatsApp → <b>Settings → Linked Devices → Link a device → Link with phone number instead</b> mein code daalein.</li>
+      <li>Bot connect ho jayega. Chat mein <code>.menu</code> likh kar commands dekhein.</li>
+      <li>Bot ko apne naam se chalane ke liye <code>.botname Apna Naam</code> likhein.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>🚀 Apna bot khud deploy karein</h2>
+    <p>Har banda apna bot apne naam se chala sakta hai. Repo se deploy karein aur settings mein apna naam/number rakhein:</p>
+    <a class="btn" href="https://railway.com/new/template?template=https://github.com/mani-freebot/Mani-MD" target="_blank" rel="noopener">Deploy on Railway</a>
+    <a class="btn alt" href="https://render.com/deploy?repo=https://github.com/mani-freebot/Mani-MD" target="_blank" rel="noopener">Deploy on Render</a>
+    <ol style="margin-top:12px">
+      <li>Deploy ke baad <b>Variables / Environment</b> mein ye set karein: <code>BOT_NAME</code> (apne bot ka naam), <code>OWNER_NAME</code> (apna naam), <code>OWNER_NUMBER</code> (apna number country code ke sath), <code>PREFIX=.</code>, <code>MODE=public</code>.</li>
+      <li>Public URL ko <code>APP_URL</code> aur <code>PAIRING_URL</code> mein daalein.</li>
+      <li>Apni pairing site khol kar number pair karein — bot aapke naam se chalega.</li>
+    </ol>
+  </section>
+
+  <div class="grid">
+    <div class="mini"><b>👑 Owner</b>Muhammad Suleman (Mani Mode)<br>Owner number: jald add hoga</div>
+    <div class="mini"><b>📢 WhatsApp Channel</b>Channel link jald add hoga.</div>
+    <div class="mini"><b>👥 Support Group</b>Group link jald add hoga.</div>
+  </div>
+
+  <section class="card warn">
+    <h2>⚠️ Zaroori baat</h2>
+    <p>Ye unofficial WhatsApp bot hai. Spam ya ghalat istemal se aapka number ban ho sakta hai. Apna asal number soch samajh kar pair karein, aur pair code kisi ke sath share na karein.</p>
+  </section>
+
+  <h2 style="margin:22px 0 6px">❓ Aksar sawal (FAQ)</h2>
+  <details><summary>Pair code nahi aa raha, kya karun?</summary>Number country code ke sath sahi likhein (<code>+</code> ke baghair), phir dobara GET PAIR CODE dabayein. Server busy ho to 1 minute ruk kar try karein.</details>
+  <details><summary>Bot ka naam apna kaise rakhun?</summary>Pair hone ke baad chat mein <code>.botname Apna Naam</code> likhein. Apna deploy kiya hai to <code>BOT_NAME</code> variable bhi set karein.</details>
+  <details><summary>Commands kahan milengi?</summary>Bot wali chat mein <code>.menu</code> likhein, saari commands aa jayengi.</details>
+  <details><summary>Bot band kaise karun?</summary>Pairing page par DISCONNECT dabayein, ya WhatsApp → Linked Devices se device logout kar dein.</details>
+
+  <div class="footer">♥ Developer: Muhammad Suleman (Mani Mode) • Mani Mode Bot</div>
+</div>
+<script>fetch('/active').then(r=>r.json()).then(d=>{document.getElementById('statActive').textContent=d.count??'0'}).catch(()=>{document.getElementById('statActive').textContent='0'});</script>
+</body>
+</html>

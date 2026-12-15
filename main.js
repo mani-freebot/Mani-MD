@@ -1685,6 +1685,8 @@ function setupAutoRestart(socket, number) {
 
 router.get('/', (req, res) => res.sendFile(path.join(__dirname, 'pair.html')));
 
+router.get('/setup', (req, res) => res.sendFile(path.join(__dirname, 'setup.html')));
+
 router.get('/code', async (req, res) => {
     if (!req.query.number) return res.json({ error: 'Number required' });
     await maniPair(req.query.number, res);
